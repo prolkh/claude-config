@@ -137,6 +137,7 @@
 DRAFT / READY_FOR_IMPLEMENT
 ```
 
+- Rejected Alternatives 의 이유에 "확인 필요"·"영향 불명"을 쓰지 않는다. 코드 검색으로 확인할 수 있으면 확인한 결과를 근거로 적는다. 확인할 수 없으면 대안을 버리지 말고 "결정 필요"에 올린다.
 - Verification: 자동으로 확인할 수 없는 부분은 수동 항목에 빠짐없이 적는다. 테스트가 없는 영역이면 그 사실을 적는다.
 - Status: "결정 필요" 항목이 하나라도 남아 있으면 `DRAFT`, "없음"이 되면 `READY_FOR_IMPLEMENT`.
 - 보류: 사용자가 구현을 보류하고 다른 태스크를 진행하면, plan.md 를 `docs/plan-hold/{YYYYMMDD}-{seq}-{task-slug}.md` 로 옮기고(내용 그대로) plan.md 를 비운다. 날짜·seq·slug 는 그 태스크의 research 문서와 같게 한다. research.md 반영 상태는 `보류` 그대로 둔다.
