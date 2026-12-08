@@ -7,6 +7,10 @@
     "allow": [
       "Bash(rmdir *)"
     ],
+    "ask": [
+      "Bash(git push)",
+      "Bash(git push *)"
+    ],
     "deny": [
       "Read(//**/.env)",
       "Read(//**/.env.*)",
